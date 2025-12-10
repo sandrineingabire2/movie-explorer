@@ -1,9 +1,8 @@
 const CategoryFilter = ({ category, setCategory }) => (
   <select
-    className="input"
+    className={`genre-select ${category ? 'selected' : ''}`}
     value={category}
     onChange={(e) => setCategory(e.target.value)}
-    style={{ marginBottom: '2rem', width: '200px' }}
   >
     <option value="">All Genres</option>
     <option value="Drama">Drama</option>

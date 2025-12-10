@@ -237,3 +237,64 @@ body {
   transform: scale(1.05);
   box-shadow: 0 4px 15px rgba(229, 9, 20, 0.5);
 }
+
+.genre-select {
+  background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+  color: white;
+  border: 2px solid #555;
+  padding: 12px 20px 12px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-bottom: 2rem;
+  width: 220px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  appearance: none;
+  background-image: linear-gradient(135deg, #1a1a1a, #2a2a2a), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8"><path fill="%23e50914" d="M6 8L0 2h12z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: auto, 12px;
+  font-weight: 600;
+}
+
+.genre-select.selected {
+  background: linear-gradient(135deg, #e50914, #f40612);
+  border-color: #e50914;
+  box-shadow: 0 4px 20px rgba(229, 9, 20, 0.4);
+}
+
+.genre-select:focus {
+  outline: none;
+  border-color: #e50914;
+  box-shadow: 0 0 25px rgba(229, 9, 20, 0.5), 0 0 50px rgba(229, 9, 20, 0.2);
+  transform: scale(1.02);
+}
+
+.genre-select:hover {
+  border-color: #e50914;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  transform: translateY(-2px);
+}
+
+.genre-select option {
+  background: #1a1a1a;
+  color: #ccc;
+  padding: 12px 20px;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 10px;
+  margin: 2px;
+}
+
+.genre-select option:hover {
+  background: #e50914;
+  color: #ccc;
+}
+
+.genre-select option:checked {
+  background: linear-gradient(45deg, #e50914, #f40612);
+  color: #ccc;
+  font-weight: bold;
+}
